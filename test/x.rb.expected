@@ -1,0 +1,5 @@
+ok   the authorize URL
+ok   the token and the profile requests
+ok   a profile with a confirmed address, and one without
+ok   an answer of errors only is refused
+4 tests, 17 assertions, 0 failures
